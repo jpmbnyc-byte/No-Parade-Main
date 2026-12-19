@@ -1,0 +1,3 @@
+# Static No Parade directory. No framework or build service required.
+[build]
+  publish = "."
